@@ -1,0 +1,8 @@
+.env
+*.env
+respaldo*.sql
+*.dump
+web-ext-artifacts/
+.web-extension-id
+.amo-upload-uuid
+__pycache__/

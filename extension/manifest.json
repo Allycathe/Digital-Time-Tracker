@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "Digital Time Manager",
+  "version": "0.3.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "foco@alonso.local",
+      "data_collection_permissions": { "required": ["browsingActivity"] }
+    }
+  },
+  "permissions": ["storage", "tabs", "idle", "<all_urls>"],
+  "background": { "scripts": ["api.js", "background.js"], "persistent": true },
+  "options_ui": { "page": "opciones.html", "open_in_tab": true }
+}

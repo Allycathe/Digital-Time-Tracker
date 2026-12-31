@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Time Manager · Panel</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; margin: 0 auto; max-width: 1000px; padding: 16px; }
+  .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  section { border: 1px solid #8885; border-radius: 10px; padding: 12px; min-width: 0; }
+  h2 { font-size: 1rem; margin: 0 0 8px; }
+  .num { font-size: 1.8rem; font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; } td, th { text-align: left; padding: 4px; }
+</style>
+<h1>Digital Time Manager</h1>
+<div class="grid" id="resumen"></div>
+<p>Ver detalle de:
+  <select id="periodo"><option value="dia">hoy</option><option value="semana" selected>esta semana</option><option value="mes">este mes</option></select>
+</p>
+<div class="grid">
+  <section><h2>Tiempo por app</h2><canvas id="torta"></canvas></section>
+  <section><h2>Minutos según hora del día</h2><canvas id="horas"></canvas></section>
+  <section><h2>Últimos 30 días (min por dispositivo)</h2><canvas id="dias"></canvas></section>
+  <section><h2>Apps</h2><table id="apps"></table></section>
+  <section><h2>Sesiones de hoy</h2><table id="sesiones"></table></section>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+<script src="panel.js"></script>
+</html>

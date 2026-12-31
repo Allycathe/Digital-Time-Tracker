@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Digital Time Manager · Opciones</title>
+<style>:root{color-scheme:light dark}body{font-family:system-ui;max-width:600px;margin:auto;padding:16px}input{width:100%;margin-bottom:8px}li{margin:6px 0}</style>
+<h2>Conexión</h2>
+<label>URL de la API <input id="url" value="http://localhost:8000"></label>
+<label>API key <input id="clave" type="password"></label>
+<button id="conectar">Guardar conexión</button>
+<h2>Reglas</h2>
+<ul id="reglas"></ul>
+<label>Nombre <input id="nombre" placeholder="Redes"></label>
+<label>Sitios y apps, separados por coma <input id="objetivos" placeholder="reddit.com, pinterest.com, com.reddit.frontpage"></label>
+<label>Minutos por día <input id="minutos" type="number" min="1" max="1440" value="60"></label>
+<button id="guardar">Guardar regla</button>
+<p id="aviso"></p>
+<script src="api.js"></script>
+<script src="opciones.js"></script>
